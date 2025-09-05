@@ -1,0 +1,62 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-family: "Lato", sans-serif;
+}
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+#root,
+#__next {
+  isolation: isolate;
+}
+
+/* Custom global styles */
+html {
+  --shadow-color: 250deg 35% 11%;
+  /* prettier-ignore */
+  --shadow-card: 0px 1px 2px hsl(50deg 20% 50% / 0.2),
+  0px 2px 4px hsl(50deg 20% 50% / 0.2), 0px 4px 8px hsl(50deg 20% 50% / 0.2),
+  0px 8px 16px hsl(50deg 20% 50% / 0.2);
+
+  --font-family: "Work Sans";
+}
+
+body {
+  background-attachment: fixed;
+  font-family: var(--font-family);
+  background-image: hsl(156, 71%, 51%) 50%;
+  /* background-image: #000; */
+}
